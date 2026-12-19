@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin · Lost &amp; Found</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/admin.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Foundry <span>community lost &amp; found</span></a>
+    <a class="admin-link" href="/">Public board</a>
+  </header>
+  <main class="admin-main">
+    <section class="admin-intro">
+      <p class="eyebrow">Administration</p>
+      <h1>Manage reports.</h1>
+      <p class="muted">Review submissions and claims, then update an item's status.</p>
+    </section>
+    <form id="admin-login" class="admin-login">
+      <label>Admin token<input id="admin-token" type="password" autocomplete="current-password" required></label>
+      <button class="button button-dark" type="submit">Load reports</button>
+    </form>
+    <p id="admin-message" class="form-message" role="status"></p>
+    <div id="admin-items" class="admin-items"></div>
+  </main>
+  <footer><span>Foundry</span><span>Administration</span></footer>
+</body>
+</html>
